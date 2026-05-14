@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper: #f1ebdd;
+  --ink: #1a1612;
+  --ink-2: #3d352c;
+  --ink-3: #6e6356;
+  --rule: #1a161226;
+  --accent: #c2533a;
+  --tint: #e8dfca;
+  --tint-2: #dccfb3;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply m-0 min-h-screen antialiased;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: theme(fontFamily.sans);
+    font-size: 15px;
+    line-height: 1.55;
+    font-weight: 400;
+    letter-spacing: -0.005em;
+  }
+  a {
+    @apply text-inherit no-underline;
+  }
+  a.link {
+    border-bottom: 1px solid var(--ink-3);
+    transition: border-color 0.15s, color 0.15s;
+  }
+  a.link:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  ::selection {
+    background: var(--accent);
+    color: var(--paper);
+  }
+  button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+}
+
+.mono {
+  font-family: theme(fontFamily.mono);
+  font-feature-settings: "ss01", "ss02";
+}
+.serif {
+  font-family: theme(fontFamily.serif);
+}
+
+.border-rule {
+  border-color: var(--rule);
+}
+
+.bg-paper {
+  background: var(--paper);
+}
+
+.hover-tint:hover {
+  background: color-mix(in oklab, var(--tint) 40%, transparent);
+}
+
+.hover-tint-strong:hover {
+  background: color-mix(in oklab, var(--tint) 35%, transparent);
+}
