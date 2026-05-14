@@ -1,0 +1,87 @@
+[
+  {
+    "name": "Hacker News",
+    "host": "news.ycombinator.com",
+    "url": "https://news.ycombinator.com",
+    "why": "Front page of tech. Even just the headlines teach you what's moving — the comments are where the senior engineers actually argue.",
+    "visit": "Daily, first coffee",
+    "saved": [
+      { "t": "Ask HN: What's the most interesting CS paper you read in 2025?", "k": "thread" },
+      { "t": "Show HN — pure-Rust inference for small models", "k": "show" },
+      { "t": "How we serve 100k req/s on a single box", "k": "blog" }
+    ]
+  },
+  {
+    "name": "Indie Hackers",
+    "host": "indiehackers.com",
+    "url": "https://indiehackers.com",
+    "why": "Founders publishing their actual numbers. Useful for sanity-checking what 'small but viable' looks like and what failed for someone before me.",
+    "visit": "Weekend reading",
+    "saved": [
+      { "t": "From $0 to $4k MRR in 9 months — what I'd do differently", "k": "journey" },
+      { "t": "The pricing change that doubled my conversion", "k": "post" }
+    ]
+  },
+  {
+    "name": "HackerNoon",
+    "host": "hackernoon.com",
+    "url": "https://hackernoon.com",
+    "why": "War stories from the trenches. Reverse-engineering, post-mortems, migrations that went sideways — the writing that's actually worth your time, not the listicles.",
+    "visit": "Linked from HN",
+    "saved": [
+      { "t": "What really went wrong in our cloud migration", "k": "postmortem" },
+      { "t": "How I reverse-engineered a proprietary API", "k": "deep-dive" }
+    ]
+  },
+  {
+    "name": "Algomaster",
+    "host": "algomaster.io",
+    "url": "https://algomaster.io",
+    "why": "Structured DSA path instead of random LeetCode roulette. One concept builds on the next.",
+    "visit": "30 min, three times a week",
+    "saved": [{ "t": "Sliding window — the patterns I now reach for first", "k": "pattern" }]
+  },
+  {
+    "name": "InterviewBit",
+    "host": "interviewbit.com",
+    "url": "https://interviewbit.com",
+    "why": "Casual problem-solving to stay sharp. Not the 3 AM grind — just enough that if a recruiter pings, I'm not starting cold.",
+    "visit": "When my brain wants a puzzle",
+    "saved": []
+  },
+  {
+    "name": "System Design One",
+    "host": "systemdesign.one",
+    "url": "https://systemdesign.one",
+    "why": "Short, dense breakdowns of well-known architectures. Good for revisiting fundamentals you think you already know.",
+    "visit": "Before interview prep",
+    "saved": [
+      { "t": "Designing Dropbox", "k": "case" },
+      { "t": "Rate limiter — token bucket vs leaky bucket", "k": "primitive" }
+    ]
+  },
+  {
+    "name": "Hello Interview",
+    "host": "hellointerview.com",
+    "url": "https://hellointerview.com",
+    "why": "Mock interviews and structured rubrics. Useful both as a candidate and as someone running interview loops.",
+    "visit": "Cycle prep",
+    "saved": []
+  },
+  {
+    "name": "GitHub feed",
+    "host": "github.com",
+    "url": "https://github.com",
+    "why": "Trending repos in C++, Go, ML infra. This is where I find tools to steal ideas from before they hit HN.",
+    "visit": "Every morning",
+    "saved": []
+  },
+  {
+    "name": "Deep Research",
+    "host": "chatgpt.com & gemini.google.com",
+    "url": "https://chatgpt.com",
+    "why": "Replaced the old workflow of 10 Medium tabs and a 40-min YouTube video. Closest thing to having a senior engineer on call.",
+    "visit": "Whenever I need a primer",
+    "saved": [{ "t": "30+ research guides written this way so far", "k": "habit" }]
+  }
+]

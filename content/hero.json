@@ -1,0 +1,21 @@
+{
+  "name": "Zeeshan Haque",
+  "pills": ["Founder", "Computer Vision", "Cloud Infrastructure", "Ex-AMD", "Ex-Google"],
+  "subtitle": "A decade of computer vision and infrastructure work — most recently teaching GPUs to serve language models efficiently, and teaching cameras to tell when a hospital room has actually been cleaned.",
+  "body": [
+    "I'm an engineer based in Los Angeles. I started in image processing at Samsung, spent two years putting SLAM onto a one-watt vision processor at Nod Labs, then six years between Google, Greater Industries, Dirac, AMD and Mynatek building the infra that lets vision models, LLMs, and supply-chain simulations actually run in production.",
+    "In 2025 I started Leka AI, a consultancy for teams that have outgrown their architecture and need someone to draw the next one — and stay long enough to see it survive the on-call rotation."
+  ],
+  "portrait": "/portrait.jpg",
+  "banner": "/banner.jpg",
+  "bannerAlt": "Grand Canyon, viewing from the South Rim",
+  "bannerCaptionLeft": "Fig. 01 · The Grand Canyon, South Rim",
+  "bannerCaptionRight": "Where I think best.",
+  "currently": [
+    "Leading Leka AI, taking on architecture engagements",
+    "Writing about LLM serving on heterogeneous GPUs",
+    "Reading Database Internals (slowly)"
+  ],
+  "pastLives": "AMD · Google · Mynatek\nDirac · Nod Labs · Samsung",
+  "languages": "English · Bengali · Hindi\n· Arabic (a little) · French (a little)"
+}

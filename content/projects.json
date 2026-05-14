@@ -1,0 +1,56 @@
+[
+  {
+    "id": "extend-attn",
+    "title": "Extend Attention for LLM prefill",
+    "where": "AMD · SHARK",
+    "year": "2025",
+    "blurb": "Designed and shipped an extend-attention mechanism so SHARK can prefill long prompts in chunks instead of one shot. Dynamic chunk sizing recomputes from the live batch, which kept GPUs hot and prevented the OOM cliffs we'd been hitting at the tail of mixed-length workloads.",
+    "tags": ["GPU kernels", "LLM serving", "C++"],
+    "mark": "attn"
+  },
+  {
+    "id": "pose-compliance",
+    "title": "Six-phase vision pipeline for room cleaning",
+    "where": "Mynatek",
+    "year": "2024–2026",
+    "blurb": "A hospital camera watches a room turnover and our pipeline decides — in real time, on edge devices — whether the protocol was followed. Pose tracking, action recognition, object detection, and a verification stage built so a single fleet can serve many tenants with full data isolation.",
+    "tags": ["Edge CV", "Action recognition", "Multi-tenant"],
+    "mark": "pose"
+  },
+  {
+    "id": "cad-upload",
+    "title": "Fault-tolerant multipart for 1GB+ CAD",
+    "where": "Dirac",
+    "year": "2024",
+    "blurb": "Engineers needed to push gigabyte-scale CAD assemblies through unreliable office networks. The system chunks, resumes, deduplicates, and verifies under partial failure — and the same primitives power the download path, so a dropped VPN doesn't cost an hour of upload.",
+    "tags": ["Distributed systems", "Go", "AWS"],
+    "mark": "stack"
+  },
+  {
+    "id": "seam-ads",
+    "title": "Seam-carving for retargeted ad creatives",
+    "where": "Google",
+    "year": "2021",
+    "blurb": "Advertisers ship one creative; the slot they bid on wants ten aspect ratios. I rewrote the infra so seam carving could generate every required size from a single source image without obviously mangling the focal subjects.",
+    "tags": ["Computer vision", "Pipelines", "C++"],
+    "mark": "seams"
+  },
+  {
+    "id": "slam-myriad",
+    "title": "SLAM on a 1-watt vision processor",
+    "where": "Nod Labs",
+    "year": "2019",
+    "blurb": "Led the SLAM team in fitting a tracker onto the Intel Myriad 2 VPU. Hit ~5 mm accuracy by parallelizing across the chip's vision modules and aggressively pruning features that didn't track on hardware that small.",
+    "tags": ["SLAM", "Embedded", "Stereo"],
+    "mark": "points"
+  },
+  {
+    "id": "uav-cad",
+    "title": "Localizing a UAV inside its own CAD model",
+    "where": "Research · UND",
+    "year": "2017",
+    "blurb": "My thesis: given the CAD model of the environment a drone is flying through, match macro-features the onboard camera sees against the model to recover pose. Two papers came out of it.",
+    "tags": ["UAV", "3D matching", "Research"],
+    "mark": "polygon"
+  }
+]

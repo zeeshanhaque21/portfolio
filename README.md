@@ -1,0 +1,46 @@
+# personal-website
+
+Lean **Go** backend serves editable **JSON** (site copy, reading list, links) and **Markdown articles** from `content/`. Use any frontend (Next.js, Vite, etc.) that consumes JSON or render Markdown client-side.
+
+If you open **`/` in the browser** without `-static`, you now get a small JSON index that lists API paths (previously this was a bare 404).
+
+If you use **`-static ./web/dist`**, make sure `web/dist/index.html` exists after your frontend build; otherwise `/` and client-side routes will return 404 until the build is present.
+
+## Run the API
+
+```bash
+go run ./cmd/server -addr :8080 -content ./content
+```
+
+Endpoints:
+
+- `GET /` — JSON discovery (lists API paths when not using `-static`)
+- `GET /health` — liveness JSON
+- `GET /api/v1/site` — site payload (meta, hero, roles, projects, reading, publications, notes, musings, contact, links)
+- `GET /api/v1/articles` — `{ "articles": [ { "title", "slug", "date", "excerpt", "draft" } ] }`
+- `GET /api/v1/articles/{slug}` — article metadata + Markdown body (`format: "md"`)
+
+Drafts are hidden unless you pass `-public-drafts`.
+
+## Optional: single process for API + static build
+
+After you build a static frontend into `web/dist`:
+
+```bash
+go run ./cmd/server -content ./content -static ./web/dist
+```
+
+Non-API routes serve files from `web/dist`; SPA paths fall back to `index.html`.
+
+## Edit content
+
+| Path | Purpose |
+|------|---------|
+| `content/meta.json`, `hero.json`, `contact.json` | SEO + hero + contact |
+| `content/roles.json`, `projects.json`, `reading.json`, … | Section data |
+| `content/links.json` | Extra nav links (label + href) |
+| `content/articles/*.md` | Blog-style posts with JSON frontmatter |
+
+Article frontmatter is **JSON** between the first pair of `---` lines (valid JSON object). Fields: `title`, `slug`, `date`, `excerpt`, `draft`.
+
+Design reference lives in `design_handoff_personal_site/` (prototype HTML/JSX).

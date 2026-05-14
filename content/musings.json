@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Extend Attention: prefilling LLMs in chunks without the OOM cliff",
+    "blurb": "How dynamic chunking lets a serving stack stay batched and busy through long-prompt traffic — and what we got wrong on the way there.",
+    "status": "drafting",
+    "readMin": 12,
+    "tags": ["llm-serving", "gpu", "amd"],
+    "url": "https://medium.com"
+  },
+  {
+    "title": "The cheapest reliability feature you'll ever ship is rejecting load",
+    "blurb": "Most teams discover queueing the hard way. A short argument for backpressure-first design, with concrete recipes for queues, rejection, and shedding.",
+    "status": "outlining",
+    "readMin": 9,
+    "tags": ["reliability", "distributed-systems"],
+    "url": "https://medium.com"
+  },
+  {
+    "title": "Running SLAM on a one-watt vision processor",
+    "blurb": "Field notes from two years of fitting a stereo SLAM tracker onto the Intel Myriad 2: what the hardware actually wanted, and what we had to stop doing.",
+    "status": "drafting",
+    "readMin": 14,
+    "tags": ["slam", "embedded", "computer-vision"],
+    "url": "https://medium.com"
+  },
+  {
+    "title": "Prototype → On-Call: an architectural transformation playbook",
+    "blurb": "A pattern I keep reaching for when an enterprise codebase has outgrown its first architecture. Drawn from four engagements at three companies.",
+    "status": "planned",
+    "readMin": 18,
+    "tags": ["architecture", "leadership"],
+    "url": "https://medium.com"
+  },
+  {
+    "title": "Six-phase vision on the edge, in hospitals",
+    "blurb": "Pose, action, object, verification — and the thing nobody tells you about deploying CV at sites where you can't redeploy in an afternoon.",
+    "status": "planned",
+    "readMin": 11,
+    "tags": ["edge", "healthcare", "cv"],
+    "url": "https://medium.com"
+  },
+  {
+    "title": "Seam carving in 2026: an underrated hammer",
+    "blurb": "Everyone has moved on to generative resizing. Seam carving is still the most predictable tool for retargeting creative — here's where it still beats the new stuff.",
+    "status": "planned",
+    "readMin": 7,
+    "tags": ["computer-vision", "ads"],
+    "url": "https://medium.com"
+  }
+]

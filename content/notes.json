@@ -1,0 +1,18 @@
+[
+  {
+    "t": "Architectural transformations don't fail in the diagram — they fail in week six, in the on-call rotation.",
+    "k": "note"
+  },
+  {
+    "t": "If your pipeline can't survive a 2 GB blob, you don't have a pipeline. You have a happy-path script.",
+    "k": "note"
+  },
+  {
+    "t": "The cheapest reliability feature is rejecting load you can't serve, gracefully and early.",
+    "k": "note"
+  },
+  {
+    "t": "Most CV problems are 70% data, 25% calibration, 5% the model you were arguing about.",
+    "k": "note"
+  }
+]
