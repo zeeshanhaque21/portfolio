@@ -1,0 +1,10 @@
+services:
+  site:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+    # Mount local content to edit copy without rebuilding the image:
+    # volumes:
+    #   - ./content:/content:ro

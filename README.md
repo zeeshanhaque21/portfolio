@@ -45,15 +45,23 @@ Endpoints:
 
 Drafts are hidden unless you pass `-public-drafts`.
 
-## Optional: single process for API + static build
+## Container (Docker)
 
-After you build a static frontend into `web/dist`:
+Build and run the site (API + static UI) on port **8080**:
 
 ```bash
-go run ./cmd/server -content ./content -static ./web/dist
+docker compose up --build
 ```
 
-Non-API routes serve files from `web/dist`; SPA paths fall back to `index.html`.
+Or with Docker only:
+
+```bash
+docker build -t personal-website .
+docker run --rm -p 8080:8080 personal-website
+```
+
+Override baked-in content by mounting `./content` read-only (see comments in `docker-compose.yml`).
+
 
 ## Edit content
 

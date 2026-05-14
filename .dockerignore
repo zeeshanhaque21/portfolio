@@ -1,0 +1,7 @@
+.git
+.cursor
+**/.DS_Store
+**/node_modules
+web/node_modules
+web/dist
+design_handoff_personal_site

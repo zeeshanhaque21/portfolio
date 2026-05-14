@@ -13,8 +13,20 @@ import (
 	"personal-website/internal/content"
 )
 
+// listenAddrFromEnv returns ":8080" unless PORT is set (e.g. "8080" or ":8080") for containers.
+func listenAddrFromEnv() string {
+	p := strings.TrimSpace(os.Getenv("PORT"))
+	if p == "" {
+		return ":8080"
+	}
+	if strings.HasPrefix(p, ":") {
+		return p
+	}
+	return ":" + p
+}
+
 func main() {
-	addr := flag.String("addr", ":8080", "listen address")
+	addr := flag.String("addr", listenAddrFromEnv(), "listen address")
 	contentDir := flag.String("content", "content", "directory with site JSON + articles/")
 	staticDir := flag.String("static", "", "if set, serve static files (e.g. web/dist) and SPA fallback index.html")
 	publicDrafts := flag.Bool("public-drafts", false, "include draft articles in API (default false)")
