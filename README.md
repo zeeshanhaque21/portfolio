@@ -2,6 +2,29 @@
 
 Lean **Go** backend serves editable **JSON** (site copy, reading list, links) and **Markdown articles** from `content/`. Use any frontend (Next.js, Vite, etc.) that consumes JSON or render Markdown client-side.
 
+## Run the web app (development)
+
+Terminal 1 — API:
+
+```bash
+go run ./cmd/server -addr :8080 -content ./content
+```
+
+Terminal 2 — Vite (proxies `/api` to the server above):
+
+```bash
+cd web && npm install && npm run dev
+```
+
+Open http://localhost:5173 — the UI loads `/api/v1/site` and renders all sections; `/articles/:slug` renders Markdown from the API.
+
+Production build + single binary host:
+
+```bash
+cd web && npm run build
+go run ./cmd/server -content ./content -static ./web/dist
+```
+
 If you open **`/` in the browser** without `-static`, you now get a small JSON index that lists API paths (previously this was a bare 404).
 
 If you use **`-static ./web/dist`**, make sure `web/dist/index.html` exists after your frontend build; otherwise `/` and client-side routes will return 404 until the build is present.
